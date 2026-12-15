@@ -1,0 +1,21 @@
+; Showrunner in-engine demo (Godot 4.5+).
+config_version=5
+
+[application]
+
+config/name="Showrunner Demo"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.5")
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.067, 0.055, 0.05, 1)

@@ -1,9 +1,5 @@
 # Showrunner
 
-![Showrunner Demo](docs/demo.gif)
-
-<!-- TODO: drop a ~10-second in-engine recording at docs/demo.gif -->
-
 **A local-first LLM Game Director.** Showrunner sits between [Ollama](https://ollama.com) and your game engine and turns free-form local-model output into **strict, validated JSON game events**: dialogue, emotion, a typed gameplay action, and rolling NPC memory.
 
 ```
@@ -162,6 +158,8 @@ Each client is a single drop-in file with no dependencies, in `clients/`.
 > ```
 >
 > Paste the printed `https://*.trycloudflare.com` URL as the client's `baseUrl`, then turn on **Game Settings → Security → Allow HTTP Requests**.
+
+**Live demo scene:** `demo/godot/` is a Godot 4.5+ project built on the Godot client. It has an animated blacksmith whose face follows `emotion`, action banners, the raw JSON event and the rolling memory. Launch it with `.\demo\run_demo.ps1`, then press Space. The script starts the server, warms the model and opens the window.
 
 All clients fall back to a safe `"..."` / `neutral` / `none` response on network failure. Always re-check `action.type` against your own whitelist before executing it in-game.
 
