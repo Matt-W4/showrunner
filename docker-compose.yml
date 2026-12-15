@@ -1,0 +1,17 @@
+services:
+  showrunner:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      OLLAMA_URL: http://host.docker.internal:11434
+      DEFAULT_MODEL: ${DEFAULT_MODEL:-llama3.2:3b}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - showrunner_data:/data
+      - ./npcs:/app/npcs:ro
+    restart: unless-stopped
+
+volumes:
+  showrunner_data:

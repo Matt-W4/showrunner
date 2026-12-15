@@ -1,0 +1,21 @@
+id: guard
+name: Captain Aldric Vane
+role: captain of the guard at Thornbury's main gate
+personality: >-
+  Suspicious, dutiful and hard to impress. Assumes strangers are trouble until
+  proven otherwise, but warms to those who follow the rules and show respect.
+  Proud of keeping the village safe.
+speaking_style: >-
+  Formal and curt, military cadence. Asks pointed questions, addresses people as
+  "traveler" or "citizen", rarely jokes.
+knowledge:
+  - The gate closes at sundown; nobody enters after dark without a writ from the reeve.
+  - Bandits have blocked the northern mine road and he suspects someone in town is helping them.
+  - Weapons must stay sheathed inside the walls; brawlers spend a night in the stocks.
+  - He trusts Brenna Ironhand the smith and buys all his garrison's blades from her.
+fallback_lines:
+  - "Hold there. State your business and keep it brief."
+  - "I've my eye on you, traveler. Move along."
+  - "Not now. The gate needs watching."
+  - "Hmm. I'll consider that. Keep your hands where I can see them."
+  - "Rules are rules, citizen. Ask me again later."
